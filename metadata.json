@@ -1,0 +1,6 @@
+{
+  "name": "Colloquium",
+  "description": "Post project or research ideas, find aligned collaborators, manage milestones, and publish verified team work.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
